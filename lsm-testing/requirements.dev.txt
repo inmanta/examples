@@ -1,4 +1,4 @@
 inmanta-dev-dependencies[module]==2.224.0
 pytest-inmanta==4.1.1
-pytest-inmanta-lsm==4.3.2
+pytest-inmanta-lsm==4.4.0
 types-PyYAML==6.0.12.20261206
